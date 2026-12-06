@@ -1,0 +1,21 @@
+# 运行产物
+__pycache__/
+*.py[cod]
+*.bak.lps
+backups/
+
+# 本地环境
+.venv/
+venv/
+.env
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 打包产物
+build/
+dist/
+*.spec
